@@ -1,0 +1,8 @@
+{
+    "require": {
+        "ichtrojan/laravel-otp": "^2.0"
+    },
+    "require-dev": {
+        "laravel/breeze": "^2.3"
+    }
+}
